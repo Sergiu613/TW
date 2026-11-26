@@ -10,4 +10,5 @@ urlpatterns = [
     path('universities/', views.universities, name='universities'),
     path('chatbot/', views.chatbot, name='chatbot'),
     path('galerie/', views.galerie, name='galerie'),
+    path('ghibli/', views.ghibli_page, name='ghibli_page'),
 ]

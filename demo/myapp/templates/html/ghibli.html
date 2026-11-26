@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'CSS/home_style.css' %}">
+    <link rel="stylesheet" href="{% static 'CSS/ghibli_style.css' %}">
+    <link rel="stylesheet" href="{% static 'CSS/cursor.css' %}">
+    <title>Studio Ghibli - Comunitatea de Tehnologii Web</title>
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <h1>Studio Ghibli</h1>
+            <nav>
+                <ul>
+                    <li><a href="{% url 'home' %}">Acasă</a></li>
+                    <li><a href="{% url 'universities' %}">Facultăți</a></li>
+                    <li><a href="{% url 'chatbot' %}">ChatBot</a></li>
+                    <li><a href="{% url 'galerie' %}">Galerie</a></li>
+                    <li><a href="{% url 'ghibli_page' %}">Ghibli</a></li>
+                    <li><a href="{% url 'login' %}" class="logout-link">Logout</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>Caută filme Studio Ghibli</h1>
+
+        <!-- Search area -->
+        <form id="searchForm">
+            <input id="queryInput" type="text" placeholder="Caută după titlu sau regizor (ex. Totoro, Miyazaki)...">
+            <button id="searchBtn" type="submit">Search</button>
+            <button id="exportBtn" type="button" disabled>Export CSV</button>
+        </form>
+
+        <!-- Status area -->
+        <p id="status" aria-live="polite"></p>
+
+        <!-- Results area -->
+        <div id="results"></div>
+    </main>
+
+    <footer>
+        <div class="container footer-container">
+            <p>&copy; CEVA</p>
+        </div>
+    </footer>
+
+    <script src="{% static 'JS/cursor.js' %}"></script>
+    <script src="{% static 'JS/ghibli.js' %}"></script>
+</body>
+</html>
