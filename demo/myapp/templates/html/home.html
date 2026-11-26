@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Comunitatea de Tehnologii Web</title>
+    <link rel="stylesheet" href="{% static 'CSS/home_style.css' %}">
+    <link rel="stylesheet" href="{% static 'CSS/cursor.css' %}">
+</head>
+<body>
+{% block content %}
+    <header>
+        <div class="container header-container">
+            <h1>Comunitatea de Tehnologii Web 2026</h1>
+            <nav>
+                <a href="{% url 'home' %}">Acasă</a>
+                <a href="#tehnologii">Tehnologii</a>
+                <a href="{% url 'universities' %}">Facultăți</a>
+                <a href="{% url 'chatbot' %}">ChatBot</a>
+                <a href="{% url 'galerie' %}">Galerie</a>
+                <a href="{% url 'login' %}" class="logout-link">Logout</a>
+            </nav>
+        </div>
+    </header>
+    
+    <main class="container">
+    <section class="columns">
+        <div class="column">
+        <h2>Lista de facultăți</h2>
+        <p>Aici poți găsi informații detaliate despre facultăți.</p>
+        <a href="{% url 'universities' %}" class="btn">Vezi mai mult</a>
+    </div>
+
+        <div class="column">
+            <h2>Tehnologii relevante</h2>
+            <p>Descoperă cele mai noi tehnologii web.</p>
+            <a href="#technologies" class="btn">Vezi mai mult</a>
+        </div>
+
+        <div class="column">
+            <h2>ChatBot</h2>
+            <p>Interacționează cu ChatBot-ul nostru.</p>
+            <a href="{% url 'chatbot' %}" class="btn">Vezi mai mult</a>
+        </div>
+    </section>
+</main>
+
+    <footer>
+        <div class="container footer-container">
+            <p>&copy; 2026 Comunitatea de Tehnologii Web</p>
+            <p>
+                <a href="https://www.uvt.ro" target="_blank">Universitatea de Vest din Timișoara</a> |
+                <a href="https://info.uvt.ro/" target="_blank">Facultatea de Informatică</a>
+            </p>
+        </div>
+    </footer>
+
+{% endblock %}
+
+    <script src="{% static 'JS/cursor.js' %}"></script>
+</body>
+</html>

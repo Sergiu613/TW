@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie - Comunitatea de Tehnologii Web</title>
+    <link rel="stylesheet" href="{% static 'CSS/home_style.css' %}">
+    <link rel="stylesheet" href="{% static 'CSS/galerie.css' %}">
+    <link rel="stylesheet" href="{% static 'CSS/cursor.css' %}">
+</head>
+<body>
+{% block content %}
+    <header>
+        <div class="container header-container">
+            <h1>Galerie foto</h1>
+            <nav>
+                <a href="{% url 'home' %}">Acasă</a>
+                <a href="{% url 'universities' %}">Facultăți</a>
+                <a href="{% url 'chatbot' %}">ChatBot</a>
+                <a href="{% url 'galerie' %}">Galerie</a>
+                <a href="{% url 'login' %}" class="logout-link">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Container principal pentru carusel -->
+        <div class="carousel-container">
+            <!-- Container pentru imaginea mare -->
+            <div class="carousel-view">
+                <!-- Imaginea curenta din carusel -->
+                <img id="carousel-image" src="{% static 'MEDIA/login-bg.jpg' %}" alt="Carusel">
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-container">
+            <p>&copy; 2026 Comunitatea de Tehnologii Web</p>
+        </div>
+    </footer>
+
+{% endblock %}
+
+    <script src="{% static 'JS/cursor.js' %}"></script>
+    <script src="{% static 'JS/galerie.js' %}"></script>
+</body>
+</html>
